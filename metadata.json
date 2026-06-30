@@ -1,0 +1,10 @@
+{
+  "name": "Remix: Momentum",
+  "description": "An AI-powered proactive productivity agent that helps you meet deadlines, auto-breaks tasks into subtasks, and suggests what to focus on right now.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
